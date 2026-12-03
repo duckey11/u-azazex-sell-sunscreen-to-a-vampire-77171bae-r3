@@ -8,7 +8,7 @@ import os
 LINE = (
     "SPF 50 finally lets a vampire walk his daughter down the aisle at noon, "
     "and appear in the family photo for the first time in 400 years, "
-    "as her dad, not a blur."
+    "as her dad, not a smear."
 )
 
 
